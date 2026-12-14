@@ -1,6 +1,6 @@
 # Awesome-Cross-Cloud-Data-Sharing
 
-# Top Cross-Cloud Data Sharing Ecosystem
+## Top Cross-Cloud Data Sharing Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Open Data Sharing Protocols, Zero-Copy Multi-Cloud Data Exchange, Data Clean Rooms, Open Table Formats & Federated Data Catalogs*  

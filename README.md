@@ -128,3 +128,12 @@ Star the repo if you find it useful!
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 - Cross-cloud and cross-organizational data sharing must comply with regional data sovereignty, privacy, and cross-border transfer regulations (such as GDPR, CCPA/CPRA, HIPAA, and India's DPDP Act).
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Cross-Cloud-Data-Sharing&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Cross-Cloud-Data-Sharing_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Cross-Cloud-Data-Sharing_growth.svg">
+  </picture>
+</a>

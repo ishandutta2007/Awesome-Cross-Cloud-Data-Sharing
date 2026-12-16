@@ -148,6 +148,17 @@ Combine **Apache Iceberg + Apache Polaris / Unity Catalog** (open table & REST c
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Cross-Cloud Data Sharing**! 🙏 If this repository helped you discover a tool, protocol, or architecture:
+
+- ⭐ **Star** this repository to help others find it
+- 🍴 **Fork** it to customize or contribute updates
+- 📢 **Share** it with your team and data engineering community
+- ☕ **Buy me a coffee / Sponsor**: [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
